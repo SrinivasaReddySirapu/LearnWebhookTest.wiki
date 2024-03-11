@@ -1,4 +1,4 @@
-**# Srinivasa Reddy Sirapu's Journey to Cloud Course**
+**# Srinivasa Reddy Sirapu's Journey to Cloud**
 ***
 
 ***
